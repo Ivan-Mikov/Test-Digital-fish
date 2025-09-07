@@ -1,0 +1,37 @@
+.description {
+  aspect-ratio: 3/1;
+}
+
+.buttons {
+  display: flex;
+}
+
+.create-button {
+  justify-content: space-between;
+  width: 10rem;
+  aspect-ratio: 3/1;
+  border-color: rgb(23, 117, 194);
+  font-size: medium;
+  color: white;
+  background-color: rgb(23, 117, 194);
+  border-radius: 10px;
+  border-width: 3px;
+  border-style: solid;
+  margin-top: 1rem;
+  margin-right: 1rem;
+}
+
+.cancel-button {
+  justify-content: space-between;
+  width: 10rem;
+  aspect-ratio: 3/1;
+  border-color: rgb(194, 14, 14);
+  font-size: medium;
+  color: rgb(194, 14, 14);
+  background-color: white;
+  border-radius: 10px;
+  border-width: 3px;
+  border-style: solid;
+  margin-top: 1rem;
+  margin-right: 1rem;
+}

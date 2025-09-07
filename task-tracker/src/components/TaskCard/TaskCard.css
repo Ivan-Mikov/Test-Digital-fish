@@ -1,0 +1,48 @@
+#task-card {
+  font-size: 100%;
+  border-radius: 10px;
+  border-width: 3px;
+  border-style: solid;
+  width: 100%;
+  aspect-ratio: 2/1;
+  background-color: white;
+  border-color: rgb(55, 157, 241);
+  margin-bottom: 1rem;
+}
+
+.name {
+  line-clamp: 2;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  text-align: left;
+  margin: 0.5rem;
+  padding-bottom: 1rem;
+  padding-top: 1rem;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  color: grey;
+  margin: 0.5rem;
+}
+
+.id {
+  text-align: right;
+}
+
+.status {
+  display: flex;
+  justify-content: flex-start;
+  font-size: 100%;
+  margin: 0.5rem;
+  border-radius: 5px;
+  border-style: none;
+  background-color: rgb(227, 227, 227);
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}

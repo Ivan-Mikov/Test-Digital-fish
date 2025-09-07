@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter&family=Roboto:wght@400;700&family=Titillium+Web&display=swap");
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+h2 {
+  padding-left: 1rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 25%;
+  margin: 1rem;
+}
+
+input,
+textarea,
+select {
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  border-radius: 0.5rem;
+  border-color: rgb(55, 157, 241);
+  border-width: 2px;
+  border-style: solid;
+  vertical-align: top;
+  resize: none;
+  font-family: inherit;
+}
+
+select {
+  width: 40%;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: rgb(55, 157, 241);
+  box-shadow: none;
+}
+
+label {
+  margin-top: 2rem;
+}
